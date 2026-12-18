@@ -140,11 +140,12 @@
 
 <section id="it">
 <h1>AdBuster – Informativa sulla privacy</h1>
-<p class="meta">Ultimo aggiornamento: 4 dicembre 2026 · Sviluppatore: M.A. Studio</p>
+<p class="meta">Ultimo aggiornamento: 18 dicembre 2026 · Sviluppatore: M.A. Studio</p>
 
 <p>AdBuster è un browser per Android che blocca pubblicità e tracker. È progettato per funzionare
-senza raccogliere dati: <strong>non abbiamo server, non usiamo analytics, SDK pubblicitari o
-sistemi di tracciamento, e non riceviamo i tuoi dati</strong>.</p>
+senza raccogliere dati: <strong>non usiamo analytics, SDK pubblicitari o sistemi di tracciamento, e non riceviamo
+i tuoi dati di navigazione</strong>. L'unico servizio gestito da noi è la verifica dell'acquisto di
+AdBuster Pro, descritta sotto.</p>
 
 <h2>Dati che restano sul tuo dispositivo</h2>
 <p>Cronologia, segnalibri, schede, password salvate, impostazioni, regole dei filtri, userscript,
@@ -166,6 +167,7 @@ personali; i servizi ricevono, come ogni sito web, l'indirizzo IP del dispositiv
 <tr><td>Elenchi di proxy pubblici (proxyscrape, geonode) e verifica del paese (ipinfo.io)</td><td>Solo se attivi la funzione proxy</td><td>La richiesta dell'elenco; il traffico di navigazione passa poi dal proxy scelto.</td></tr>
 <tr><td>api.ipify.org</td><td>Solo quando apri il test privacy integrato</td><td>La richiesta per mostrarti il tuo indirizzo IP.</td></tr>
 <tr><td>Google Play (acquisti in-app)</td><td>Quando acquisti o ripristini AdBuster Pro</td><td>Il pagamento è gestito interamente da Google Play secondo l'<a href="https://policies.google.com/privacy">informativa di Google</a>. Non riceviamo i tuoi dati di pagamento.</td></tr>
+<tr><td>Verifica acquisti (Google Firebase: Cloud Functions, regione UE; App Check con Play Integrity)</td><td>Dopo l'acquisto o il ripristino di AdBuster Pro e poi circa una volta al giorno</td><td>Il token di acquisto di Google Play, l'ID del prodotto e il nome del pacchetto, per chiedere a Google Play se l'acquisto è valido. Play Integrity conferma che la richiesta arriva dall'app originale. Il token non è associato alla tua identità, non è salvato in database né registrato nei log; Google Cloud conserva solo log tecnici standard (es. orario e indirizzo IP). Nessun dato di navigazione è coinvolto.</td></tr>
 <tr><td>Google Cast / dispositivi sulla rete locale</td><td>Quando trasmetti un video</td><td>L'indirizzo del contenuto da riprodurre, inviato al dispositivo scelto.</td></tr>
 <tr><td>Scanner QR di Google Play Services</td><td>Quando scansioni un codice QR</td><td>L'immagine è elaborata sul dispositivo da Google Play Services.</td></tr>
 </table>
@@ -179,8 +181,9 @@ servono per download, Tor e backup. La biometria serve per bloccare le schede in
 <p>AdBuster non è rivolto ai minori di 18 anni e non raccoglie consapevolmente dati di nessuno.</p>
 
 <h2>I tuoi diritti</h2>
-<p>Poiché non raccogliamo né conserviamo dati personali, non abbiamo dati da consultare,
-correggere o cancellare. Tutti i dati dell'app sono sotto il tuo controllo sul dispositivo.</p>
+<p>Non conserviamo dati personali: il token di acquisto viene solo verificato e non salvato,
+quindi non abbiamo dati da consultare, correggere o cancellare. Sul dispositivo resta una copia firmata
+della ricevuta d'acquisto per sbloccare Pro anche offline. Tutti i dati dell'app sono sotto il tuo controllo sul dispositivo.</p>
 
 <h2>Modifiche e contatti</h2>
 <p>Se questa informativa cambia, la versione aggiornata sarà pubblicata su questa pagina con una
@@ -193,11 +196,11 @@ AdBuster su Google Play.</p>
 
 <section id="en" lang="en">
 <h1>AdBuster – Privacy policy</h1>
-<p class="meta">Last updated: December 4, 2026 · Developer: M.A. Studio</p>
+<p class="meta">Last updated: December 18, 2026 · Developer: M.A. Studio</p>
 
 <p>AdBuster is an Android browser that blocks ads and trackers. It is built to work without
-collecting data: <strong>we have no servers, use no analytics, advertising SDKs or tracking, and
-we do not receive your data</strong>.</p>
+collecting data: <strong>we use no analytics, advertising SDKs or tracking, and we do not receive your
+browsing data</strong>. The only service we run is the AdBuster Pro purchase verification, described below.</p>
 
 <h2>Data that stays on your device</h2>
 <p>History, bookmarks, tabs, saved passwords, settings, filter rules, userscripts, downloads and
@@ -219,6 +222,7 @@ website, these services see the device's IP address.</p>
 <tr><td>Public proxy lists (proxyscrape, geonode) and country check (ipinfo.io)</td><td>Only if you turn on the proxy feature</td><td>The list request; browsing traffic then goes through the chosen proxy.</td></tr>
 <tr><td>api.ipify.org</td><td>Only when you open the built-in privacy test</td><td>The request to show you your IP address.</td></tr>
 <tr><td>Google Play (in-app purchases)</td><td>When you buy or restore AdBuster Pro</td><td>Payment is handled entirely by Google Play under <a href="https://policies.google.com/privacy">Google's privacy policy</a>. We do not receive your payment details.</td></tr>
+<tr><td>Purchase verification (Google Firebase: Cloud Functions, EU region; App Check with Play Integrity)</td><td>After you buy or restore AdBuster Pro, then about once a day</td><td>The Google Play purchase token, product ID and package name, to ask Google Play whether the purchase is valid. Play Integrity confirms the request comes from the genuine app. The token is not linked to your identity, not stored in a database and not logged; Google Cloud keeps only standard technical logs (such as time and IP address). No browsing data is involved.</td></tr>
 <tr><td>Google Cast / devices on your local network</td><td>When you cast a video</td><td>The address of the content to play, sent to the device you pick.</td></tr>
 <tr><td>Google Play services QR scanner</td><td>When you scan a QR code</td><td>The image is processed on the device by Google Play services.</td></tr>
 </table>
@@ -232,7 +236,8 @@ downloads, Tor and backups. Biometrics are used to lock incognito tabs.</p>
 <p>AdBuster is not directed at children under 18 and does not knowingly collect anyone's data.</p>
 
 <h2>Your rights</h2>
-<p>Because we do not collect or keep personal data, we hold no data to access, correct or delete.
+<p>We keep no personal data: the purchase token is only checked, never stored, so we hold no data to
+access, correct or delete. A signed copy of the purchase receipt stays on your device to unlock Pro offline.
 All app data is under your control on your device.</p>
 
 <h2>Changes and contact</h2>
